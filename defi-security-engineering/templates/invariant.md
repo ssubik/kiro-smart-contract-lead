@@ -1,0 +1,11 @@
+# Property specification
+- ID / title:
+- Plain-language property:
+- Mathematical expression:
+- Applies before/after which transitions:
+- Preconditions and exceptions:
+- Independent reference model / ghost state:
+- Actors and action coverage:
+- Test or proof command, revision and result:
+- Counterexample / mutation check:
+- Limitations:
